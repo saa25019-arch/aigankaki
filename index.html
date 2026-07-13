@@ -4,7 +4,183 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>西条市の特産品 愛岩柿</title>
-    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* 全体のリセットとベース設定 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, 'Hiragino Kaku Gothic ProN', 'Hiragino Sans', Meiryo, sans-serif;
+            line-height: 1.6;
+            background-color: #fdfbf7; /* 温かみのある生成り色 */
+            color: #4a3728; /* 目に優しい濃いブラウン */
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* ヘッダー */
+        header {
+            background-color: #e67e22; /* 鮮やかな柿色 */
+            color: #ffffff;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        /* 各セクションの共通スタイル */
+        section {
+            background: #ffffff;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+
+        h2 {
+            color: #2c3e50; /* 深みのある緑・紺系 */
+            border-left: 5px solid #d35400; /* 濃い柿色のアクセント */
+            padding-left: 10px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* 画像エリア */
+        .image-area {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        #persimmon-img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .caption {
+            font-size: 0.85rem;
+            color: #7f8c8d;
+            margin-top: 5px;
+        }
+
+        /* 表（テーブル）のスタイル */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #e0dcd5;
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #fcefe3; /* 薄い柿色 */
+            color: #d35400;
+            width: 25%;
+            font-weight: bold;
+        }
+
+        /* 箇条書き（リスト） */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        /* 食べ頃チェッカー */
+        .checker-buttons {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .checker-buttons button {
+            flex: 1;
+            min-width: 150px;
+            padding: 12px;
+            background-color: #fff;
+            border: 2px solid #e67e22;
+            color: #e67e22;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        .checker-buttons button:hover {
+            background-color: #e67e22;
+            color: #fff;
+        }
+
+        .result-box {
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #7f8c8d;
+            border-radius: 4px;
+            font-weight: bold;
+            min-height: 50px;
+        }
+
+        /* リンクボタン */
+        .button-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            flex: 1;
+            min-width: 240px;
+            display: inline-block;
+            text-align: center;
+            padding: 15px 20px;
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+
+        .btn-school {
+            background-color: #27ae60; /* 農業高校をイメージした緑 */
+        }
+
+        .btn-info {
+            background-color: #2980b9; /* 知的な青 */
+        }
+
+        /* フッター */
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #7f8c8d;
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
 <body>
 
