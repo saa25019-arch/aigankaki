@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西条市の特産品 愛岩柿</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>西条市の特産品 愛岩柿（あたごがき）</h1>
+        <p>瀬戸内の温暖な気候が育んだ、冬の贅沢な味わい</p>
+    </header>
+
+    <main class="container">
+        <section class="intro-section">
+            <h2>愛岩柿とは？</h2>
+            <p>愛岩柿（あたごがき）は、愛媛県西条市で古くから栽培されている伝統的な柿の品種です。釣鐘のような大ぶりでやや縦長の形をしており、収穫直後は強い渋みがありますが、丁寧に渋抜きをすることで驚くほど上品な甘さに生まれ変わります。西条市の豊かな名水と温暖な気候に育まれた愛岩柿は、冬の贈り物（お歳暮）としても全国的に高く評価されています。</p>
+            
+            <div class="image-area">
+                <img src="https://images.unsplash.com/photo-1595855759920-86582396756a?auto=format&fit=crop&q=80&w=800" alt="愛岩柿のイメージ" id="persimmon-img">
+                <p class="caption">※画像はイメージです。実際の愛岩柿はやや縦長の釣鐘型をしています。</p>
+            </div>
+        </section>
+
+        <section class="info-section">
+            <h2>愛岩柿の基本情報</h2>
+            <table>
+                <tr>
+                    <th>主な産地</th>
+                    <td>愛媛県西条市（周桑地区など）</td>
+                </tr>
+                <tr>
+                    <th>旬の時期</th>
+                    <td>11月下旬 〜 1月中旬（冬の味覚）</td>
+                </tr>
+                <tr>
+                    <th>形状・特徴</th>
+                    <td>大きめの釣鐘型。先端がやや尖っており、果肉が緻密。</td>
+                </tr>
+                <tr>
+                    <th>味わい</th>
+                    <td>渋抜き後はまろやかで上品な甘み。サクサクからトロトロまで変化を楽しめます。</td>
+                </tr>
+            </table>
+        </section>
+
+        <section class="eat-section">
+            <h2>おすすめの食べ方</h2>
+            <ul>
+                <li><strong>サクサク食感で：</strong> 渋抜き直後のしっかりした果肉を、リンゴのように剥いて歯ごたえを楽しみます。</li>
+                <li><strong>完熟のトロトロ食感で：</strong> 常温でしばらく置くと完熟し、スプーンですくって食べられるほどジューシーになります。</li>
+                <li><strong>贅沢冷凍デザート：</strong> 完熟した愛岩柿を丸ごと冷凍庫へ。天然の「柿シャーベット」として絶品です。</li>
+                <li><strong>大人のアレンジ：</strong> 完熟果肉にクリームチーズや生ハムを合わせると、おしゃれなおつまみに変身します。</li>
+            </ul>
+        </section>
+
+        <section class="checker-section">
+            <h2>【お楽しみ機能】愛岩柿の食べ頃チェッカー</h2>
+            <p>購入時、または手元にある柿の状態を選んで、おすすめの食べ方を確認してみましょう！</p>
+            <div class="checker-buttons">
+                <button onclick="checkRipeness('hard')">触るとまだ硬い</button>
+                <button onclick="checkRipeness('medium')">少し弾力が出てきた</button>
+                <button onclick="checkRipeness('soft')">指が沈むくらい柔らかい</button>
+            </div>
+            <div id="checker-result" class="result-box">
+                ボタンを押すと、ここにアドバイスが表示されます。
+            </div>
+        </section>
+
+        <section class="link-section">
+            <h2>関連サイトのご案内</h2>
+            <div class="button-container">
+                <a href="https://saijo-ah.esnet.ed.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-school">西条農業高校 公式サイト</a>
+                <a href="https://www.ja-shuso.or.jp/" target="_blank" rel="noopener noreferrer" class="btn btn-info">愛岩柿について調べる（JA周桑）</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 西条市特産品応援団</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
